@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model files
+*.pkl
+*.pth
+*.pt
+
+# Large datasets
+BGR_224x224/
+RGB_224x224/
+GRAY_224x224/
+Raw/
+
+# OS
+.DS_Store
